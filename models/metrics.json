@@ -1,0 +1,66 @@
+{
+  "trained_at_utc": "2026-11-30T04:13:49+00:00",
+  "sklearn_version": "1.9.1",
+  "data_source": "synthetic (same schema)",
+  "n_rows": 1470,
+  "attrition_rate": 0.1564625850340136,
+  "best_model": "Logistic Regression",
+  "best_model_family": "Classical ML",
+  "best_params": "{'C': 0.01}",
+  "test_metrics": {
+    "accuracy": 0.6972789115646258,
+    "precision": 0.29906542056074764,
+    "recall": 0.6956521739130435,
+    "f1": 0.41830065359477125,
+    "roc_auc": 0.754382889200561,
+    "latency_ms_mean": 4.388610000000028,
+    "latency_ms_p95": 5.933043100012014
+  },
+  "cv_roc_auc": 0.7010542063305881,
+  "confusion_matrix": [
+    [
+      173,
+      75
+    ],
+    [
+      14,
+      32
+    ]
+  ],
+  "risk_thresholds": {
+    "low_below": 0.3,
+    "high_from": 0.6
+  },
+  "features": [
+    "Age",
+    "DailyRate",
+    "DistanceFromHome",
+    "Education",
+    "EnvironmentSatisfaction",
+    "HourlyRate",
+    "JobInvolvement",
+    "JobLevel",
+    "JobSatisfaction",
+    "MonthlyIncome",
+    "MonthlyRate",
+    "NumCompaniesWorked",
+    "PercentSalaryHike",
+    "PerformanceRating",
+    "RelationshipSatisfaction",
+    "StockOptionLevel",
+    "TotalWorkingYears",
+    "TrainingTimesLastYear",
+    "WorkLifeBalance",
+    "YearsAtCompany",
+    "YearsInCurrentRole",
+    "YearsSinceLastPromotion",
+    "YearsWithCurrManager",
+    "BusinessTravel",
+    "Department",
+    "EducationField",
+    "Gender",
+    "JobRole",
+    "MaritalStatus",
+    "OverTime"
+  ]
+}

@@ -1,0 +1,18 @@
+# Core analytics
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+scipy>=1.10
+joblib>=1.3
+matplotlib>=3.7
+seaborn>=0.12
+# REST API
+flask>=3.0
+requests>=2.31
+# Dashboard
+streamlit>=1.35
+plotly>=5.20
+# Docs / presentation generation
+python-pptx>=0.6.23
+# IBM Watson (watsonx.ai) deployment - only needed for the watson/ folder
+ibm-watsonx-ai>=1.0

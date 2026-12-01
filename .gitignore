@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+# secrets must never be committed
+*.key
+# real dataset is not committed (download it from Kaggle, see README)
+data/WA_Fn-UseC_-HR-Employee-Attrition.csv

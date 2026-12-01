@@ -1,0 +1,10 @@
+{
+  "Age": 29, "DailyRate": 800, "DistanceFromHome": 18, "Education": 3, "EnvironmentSatisfaction": 1,
+  "HourlyRate": 60, "JobInvolvement": 2, "JobLevel": 1, "JobSatisfaction": 1, "MonthlyIncome": 2600,
+  "MonthlyRate": 14000, "NumCompaniesWorked": 4, "PercentSalaryHike": 12, "PerformanceRating": 3,
+  "RelationshipSatisfaction": 2, "StockOptionLevel": 0, "TotalWorkingYears": 6, "TrainingTimesLastYear": 2,
+  "WorkLifeBalance": 1, "YearsAtCompany": 1, "YearsInCurrentRole": 1, "YearsSinceLastPromotion": 1,
+  "YearsWithCurrManager": 0, "BusinessTravel": "Travel_Frequently", "Department": "Sales",
+  "EducationField": "Marketing", "Gender": "Male", "JobRole": "Sales Representative",
+  "MaritalStatus": "Single", "OverTime": "Yes"
+}
